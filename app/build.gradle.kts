@@ -18,6 +18,18 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = false
+            // Signed with the debug key so the APK can be installed directly from GitHub releases.
+            signingConfig = signingConfigs.getByName("debug")
+        }
+    }
+
+    // Name the release APK after the project, e.g. SKAR_android_photo_categories.apk
+    applicationVariants.all {
+        if (buildType.name == "release") {
+            outputs.all {
+                (this as com.android.build.gradle.internal.api.BaseVariantOutputImpl)
+                    .outputFileName = "SKAR_android_photo_categories.apk"
+            }
         }
     }
     compileOptions {

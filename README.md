@@ -21,6 +21,12 @@ photos also show up in your normal gallery app.
 
 Built with Jetpack Compose and CameraX. Requires Android 10 (API 29) or newer.
 
+## Download
+
+Get `SKAR_android_photo_categories.apk` from the [Releases](../../releases) page and open it on your
+phone. You may need to allow installing apps from your browser or file
+manager.
+
 ## Requirements to build
 
 - Android Studio (Koala or newer), **or** command-line: JDK 17 and the
@@ -40,6 +46,16 @@ Built with Jetpack Compose and CameraX. Requires Android 10 (API 29) or newer.
 ./gradlew assembleDebug
 ./gradlew installDebug   # with a device/emulator connected
 ```
+
+To build the release APK (`app/build/outputs/apk/release/SKAR_android_photo_categories.apk`):
+
+```bash
+./gradlew assembleRelease
+```
+
+The release APK is signed with the Android debug key, so it installs without
+any extra setup. A copy built on a different computer is signed with that
+computer's debug key and won't install as an update over this one.
 
 ## Using the app
 
