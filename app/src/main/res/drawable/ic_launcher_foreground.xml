@@ -1,16 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon foreground: app glyph. Generated from favicon.svg. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp"
     android:viewportWidth="108" android:viewportHeight="108">
-    <!-- folder -->
-    <path android:fillColor="#F2C14E"
-        android:pathData="M30,38 L48,38 L53,43 L78,43 Q80,43 80,45 L80,74 Q80,76 78,76 L30,76 Q28,76 28,74 L28,40 Q28,38 30,38 Z" />
-    <!-- camera body -->
-    <path android:fillColor="#FFFFFF"
-        android:pathData="M40,52 L47,52 L50,48 L58,48 L61,52 L68,52 Q70,52 70,54 L70,70 Q70,72 68,72 L40,72 Q38,72 38,70 L38,54 Q38,52 40,52 Z" />
-    <!-- lens -->
-    <path android:fillColor="#1F6F5C"
-        android:pathData="M54,55 m-7,7 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
-    <path android:fillColor="#FFFFFF"
-        android:pathData="M54,58.5 m-3.5,3.5 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <group android:scaleX="1.1" android:scaleY="1.1" android:translateX="40.8" android:translateY="40.8">
+        <path android:fillColor="#FFFFFF" android:pathData="M12,12m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0" />
+        <path android:fillColor="#FFFFFF" android:pathData="M9,2L7.17,4H4c-1.1,0 -2,0.9 -2,2v12c0,1.1 0.9,2 2,2h16c1.1,0 2,-0.9 2,-2V6c0,-1.1 -0.9,-2 -2,-2h-3.17L15,2H9zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5z" />
+    </group>
 </vector>
