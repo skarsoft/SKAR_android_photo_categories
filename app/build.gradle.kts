@@ -11,8 +11,8 @@ android {
         applicationId = "com.skar.photocatalogs"
         minSdk = 29 // Android 10: MediaStore RELATIVE_PATH lets us write to DCIM/<folder> without storage permission
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
     }
 
     buildTypes {
